@@ -32,6 +32,7 @@ dist-ssr
 # Build outputs
 build
 dist
+docstep-dist.zip
 
 # Local SQLite database
 server/data/*.db
